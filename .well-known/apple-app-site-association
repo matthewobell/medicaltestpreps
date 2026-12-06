@@ -3,7 +3,7 @@
     "apps": [],
     "details": [
       {
-        "appID": "GOKAJ3288Y.com.medicaltestprep.emigsprep",
+        "appID": "QKQAJ3288Y.com.medicaltestprep.emigsprep",
         "paths": [
           "/__/auth/*",
           "/login",
@@ -13,5 +13,8 @@
         ]
       }
     ]
+  },
+  "webcredentials": {
+    "apps": [ "QKQAJ3288Y.com.medicaltestprep.emigsprep" ]
   }
 }
